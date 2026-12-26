@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022.  Smart Launcher SRL
+  ~ All rights reserved.
+  -->
+
+<resources>
+
+    <version>1</version>
+
+    <category title="Main actions" />
+
+    <item drawable="act_browser_adaptive" adaptive="true" />
+    <item drawable="act_dial_adaptive" adaptive="true" />
+    <item drawable="act_email_adaptive" adaptive="true" />
+    <item drawable="act_folder_adaptive" adaptive="true" />
+    <item drawable="act_message_adaptive" adaptive="true" />
+    <item drawable="act_music_adaptive" adaptive="true" />
+    <item drawable="act_photo_adaptive" adaptive="true" />
+    <item drawable="act_picture_adaptive" adaptive="true" />
+
+    <item drawable="ic_launcher" />
+
+    <item drawable="ic_weather_clear_day" />
+    <item drawable="ic_weather_clear_night" />
+    <item drawable="ic_weather_cloudy_day" />
+    <item drawable="ic_weather_cloudy_night" />
+    <item drawable="ic_weather_flat_foggy" />
+    <item drawable="ic_weather_hazy_day" />
+    <item drawable="ic_weather_hazy_night" />
+    <item drawable="ic_weather_flat_icy" />
+    <item drawable="ic_weather_flat_rainy" />
+    <item drawable="ic_weather_flat_snowy" />
+    <item drawable="ic_weather_flat_stormy" />
+    <item drawable="ic_weather_flat_windy" />
+
+    <item drawable="cat_book2" tintable="true" />
+    <item drawable="cat_business" tintable="true" />
+    <item drawable="cat_camera" tintable="true" />
+    <item drawable="cat_education" tintable="true" />
+    <item drawable="cat_entertain" tintable="true" />
+    <item drawable="cat_favorite" tintable="true" />
+    <item drawable="cat_finance" tintable="true" />
+    <item drawable="cat_fitness" tintable="true" />
+    <item drawable="cat_games" tintable="true" />
+    <item drawable="cat_internet" tintable="true" />
+    <item drawable="cat_languages" tintable="true" />
+    <item drawable="cat_lifestyle" tintable="true" />
+    <item drawable="cat_media2" tintable="true" />
+    <item drawable="cat_media" tintable="true" />
+    <item drawable="cat_medical" tintable="true" />
+    <item drawable="cat_music" tintable="true" />
+    <item drawable="cat_navigation" tintable="true" />
+    <item drawable="cat_phone" tintable="true" />
+    <item drawable="cat_productivity" tintable="true" />
+    <item drawable="cat_reading" tintable="true" />
+    <item drawable="cat_settings" tintable="true" />
+    <item drawable="cat_shopping" tintable="true" />
+    <item drawable="cat_social" tintable="true" />
+    <item drawable="cat_sport2" tintable="true" />
+    <item drawable="cat_sport" tintable="true" />
+    <item drawable="cat_theming" tintable="true" />
+    <item drawable="cat_travel" tintable="true" />
+    <item drawable="cat_utility2" tintable="true" />
+    <item drawable="cat_utility" tintable="true" />
+    <item drawable="cat_weather" tintable="true" />
+
+
+    <item drawable="act_drawer_png" />
+    <item drawable="act_widget_png" />
+    <item drawable="act_theme_png" />
+    <item drawable="act_trash_png" />
+
+    <item drawable="ic_close" tintable="true" />
+    <item drawable="ic_debug" tintable="true" />
+    <item drawable="ic_move" tintable="true" />
+    <item drawable="ic_check" tintable="true" />
+    <item drawable="ic_prev" tintable="true" />
+    <item drawable="ic_rename" tintable="true" />
+    <item drawable="ic_search" tintable="true" />
+    <item drawable="ic_play_store" tintable="true" />
+    <item drawable="ic_menu" tintable="true" />
+    <item drawable="ic_folder" tintable="true" />
+    <item drawable="ic_font" tintable="true" />
+    <item drawable="ic_paste" tintable="true" />
+
+    <item drawable="ic_edit" tintable="true" />
+    <item drawable="ic_show" tintable="true" />
+    <item drawable="ic_hide" tintable="true" />
+    <item drawable="ic_start" tintable="true" />
+    <item drawable="ic_stop" tintable="true" />
+    <item drawable="ic_uninstall" tintable="true" />
+    <item drawable="ic_alert" tintable="true" />
+
+    <item drawable="pref_add_bubble" />
+    <item drawable="pref_animation" />
+    <item drawable="pref_backup" />
+    <item drawable="pref_developer" />
+    <item drawable="pref_gestures" />
+    <item drawable="pref_info" />
+    <item drawable="pref_lock" />
+    <item drawable="pref_lockscreen" />
+    <item drawable="pref_plugins" />
+    <item drawable="pref_settings" />
+    <item drawable="pref_themes" />
+    <item drawable="pref_vote" />
+    <item drawable="pref_widgets" />
+    <item drawable="ic_transparent" />
+
+</resources>
